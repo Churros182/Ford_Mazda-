@@ -1,0 +1,6 @@
+{
+  "name": "FordMazdaFlasher",
+  "description": "Universal Android diagnostic, backup, and ECU flashing tool for Ford and Mazda vehicles via Bluetooth vLinker STN adapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FordMazdaFlasher</string>
+    <string name="subtitle_vlinker">STN Bluetooth vLinker FD / MC+ • Ford &amp; Mazda</string>
+    <string name="btn_grant_bt_permissions">Conceder permisos Bluetooth</string>
+    <string name="btn_connect">Conectar</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="btn_auto_vin">Automatic VIN</string>
+    <string name="btn_load_firmware">Cargar Firmware (.ZIP/.RAR/.VBF/.BIN/.PHF)</string>
+    <string name="btn_read_bootloader">Read Bootloader</string>
+    <string name="btn_backup">Backup</string>
+    <string name="btn_write">Write</string>
+    <string name="cd_refresh_devices">Actualizar lista de dispositivos Bluetooth</string>
+    <string name="cd_clear_console">Limpiar consola hexadecimal</string>
+    <string name="cd_battery_voltage">Voltaje de batería en vivo</string>
+</resources>
